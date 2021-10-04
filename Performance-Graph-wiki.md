@@ -2,4 +2,4 @@
 
 [[준호] JVM]()
 
-[[형근] 추상 클래스 vs 인터페이스]()
+[[형근] abstract class vs interface]()
